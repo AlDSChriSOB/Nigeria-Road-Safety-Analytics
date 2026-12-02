@@ -1,0 +1,10 @@
+{
+  "kind": "roads",
+  "title": "Nigeria Road Crash Burden and Vehicle Involvement",
+  "question": "Which states report rising crash counts, and how does national vehicle involvement change?",
+  "official": "https://microdata.nigerianstat.gov.ng/index.php/catalog/164/downloads",
+  "urls": {
+    "roads-1405": "https://microdata.nigerianstat.gov.ng/index.php/catalog/164/download/1405"
+  },
+  "limits": "State-quarter aggregates from the NBS Q1 2026 workbook using FRSC records. No road segment, time of day, enforcement history, or multivariate linked incident rows. Counts depend on reporting and exposure. Deaths per 100 reported crashes are not a fatal-crash probability. Vehicle shares cannot be interpreted as risk without vehicle-distance denominators."
+}
